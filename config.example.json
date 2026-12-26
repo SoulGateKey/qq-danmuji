@@ -1,0 +1,19 @@
+{
+  "ws_url": "ws://127.0.0.1:3001/",
+  "token": "",
+  "groups": [],
+  "voice": "Yaoyao",
+  "rate": 1,
+  "volume": 100,
+  "speak_sender": true,
+  "speak_group_name": false,
+  "same_sender_cooldown_sec": 15,
+  "read_self": false,
+  "read_poke": true,
+  "skip_pure_media": false,
+  "max_name_len": 10,
+  "max_text_len": 80,
+  "max_queue_size": 15,
+  "ignore_users": [],
+  "ignore_prefixes": []
+}

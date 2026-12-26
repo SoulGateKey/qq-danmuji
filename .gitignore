@@ -1,0 +1,21 @@
+# 本地隐私配置（包含真实 WS 地址、Token、群号等，切勿提交）
+config.json
+*.local.json
+.env
+.env.*
+
+# Python 缓存与虚拟环境
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# 日志与临时音频
+*.log
+*.wav
+
+# 编辑器配置
+.vscode/
+.idea/
